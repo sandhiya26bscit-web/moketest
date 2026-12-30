@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft dark brown drop shadow behind cream medallion -->
+    <path
+        android:fillColor="#2E2017"
+        android:fillAlpha="0.22"
+        android:pathData="M41,30 L67,30 Q79,30 79,42 L79,68 Q79,80 67,80 L41,80 Q29,80 29,68 L29,42 Q29,30 41,30 Z" />
+
+    <!-- Cream rounded-square emblem medallion -->
+    <path
+        android:fillColor="#F9F2E4"
+        android:pathData="M41,28 L67,28 Q79,28 79,40 L79,66 Q79,78 67,78 L41,78 Q29,78 29,66 L29,40 Q29,28 41,28 Z" />
+
+    <!-- Golden yellow refined inner border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C99214"
+        android:strokeWidth="1.8"
+        android:pathData="M42.5,32 L65.5,32 Q75,32 75,41.5 L75,64.5 Q75,74 65.5,74 L42.5,74 Q33,74 33,64.5 L33,41.5 Q33,32 42.5,32 Z" />
+
+    <!-- Terracotta top diamond crown finial -->
+    <path
+        android:fillColor="#B85334"
+        android:pathData="M54,35.2 L57.2,38.4 L54,41.6 L50.8,38.4 Z" />
+
+    <!-- Editorial serif letter T in rich dark brown -->
+    <path
+        android:fillColor="#2E2017"
+        android:pathData="M39.5,43 L68.5,43 L68.5,49.8 L65.4,49.8 Q64.2,46.6 61.5,46.4 L57.4,46.4 L57.4,64.4 Q57.4,66.4 60.2,66.8 L60.2,69.2 L47.8,69.2 L47.8,66.8 Q50.6,66.4 50.6,64.4 L50.6,46.4 L46.5,46.4 Q43.8,46.6 42.6,49.8 L39.5,49.8 Z" />
+
+    <!-- Golden yellow highlight stroke along crossbar -->
+    <path
+        android:strokeColor="#D9A21B"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,43.2 L65,43.2" />
+
+    <!-- Twin sage green palm-leaf flourishes flanking the base -->
+    <path
+        android:fillColor="#637A58"
+        android:pathData="M47,68.8 Q41.5,68.2 38.5,63.5 Q42.8,63.2 47,66.8 Z" />
+    <path
+        android:fillColor="#637A58"
+        android:pathData="M61,68.8 Q66.5,68.2 69.5,63.5 Q65.2,63.2 61,66.8 Z" />
+</vector>

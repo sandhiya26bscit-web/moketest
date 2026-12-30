@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="translia_terracotta">#B85334</color>
+    <color name="translia_dark_brown">#2E2017</color>
+    <color name="translia_espresso">#1E1510</color>
+    <color name="translia_golden_yellow">#C99214</color>
+    <color name="translia_sage_green">#637A58</color>
+    <color name="translia_cream">#F9F2E4</color>
+</resources>
